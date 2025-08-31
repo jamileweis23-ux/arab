@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>https://discord.gg/v999</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: url('https://cdn.discordapp.com/attachments/1390882671223115786/1401049877261193246/i-am-free-anonymous.1920x1080.gif?ex=68937a20&is=689228a0&hm=5b9e9f81b77ae83474ed7d08a230fb3b149d47f6dccb02ae95d5ce2dacd89211&') no-repeat center center fixed;
+            background-size: cover;
+            font-family: 'Courier New', Courier, monospace;
+            color: #FF0000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            flex-direction: column;
+            text-align: center;
+        }
+        .image-container img {
+            width: 750px; 
+            height: auto;
+            border: 2px solid #FF0000; 
+            border-radius: 15px;
+            box-shadow: 0 0 15px rgba(255, 0, 0, 0.8); 
+        }
+        .info {
+            margin-top: 20px;
+            font-size: 1.5em;
+            color: #FF0000; 
+            text-shadow: 0px 0px 8px #FF0000, 0px 0px 15px #FF0000, 0px 0px 25px #FF0000; 
+            letter-spacing: 4.5px; 
+            white-space: pre-wrap;
+        }
+        .text {
+            margin-top: 20px;
+            font-size: 3em; 
+            color: #FF0000; 
+            text-shadow: 0px 0px 8px #FF0000, 0px 0px 15px #FF0000, 0px 0px 25px #FF0000; 
+            letter-spacing: 4.5px; 
+        }
+    </style>
+</head>
+<body>
+    <div class="image-container">
+        <img src="https://cdn.discordapp.com/attachments/1390854982495899758/1411494184476610740/zewLEJQ.jpg?ex=68b4dbe5&is=68b38a65&hm=1effecba16d4a4c1854aa07ab231c0d8e04ba6d3aa694bc1716f8703c4760fca&" alt="Discord Image">
+    </div>
+    <audio autoplay loop>
+        <source src="https://cdn.discordapp.com/attachments/1390854982495899758/1411494924003577928/oNFR0vF.wav?ex=68b4dc96&is=68b38b16&hm=df13725c6fdee75d0bd3f5998be19800db91bfb247e37d2b30dc79d8bdd59e7f&" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+   <div class="info" id="ip-info">
+        <strong>IP: <span id="ip"></span></strong><br>
+        <span><strong>City:</strong> <span id="city"></span></span><br>
+        <span><strong>Region:</strong> <span id="region"></span></span><br>
+        <span><strong>Country:</strong> <span id="country"></span></span><br>
+        <span><strong>Location:</strong> <span id="loc"></span></span><br>
+        <span><strong>Organization:</strong> <span id="org"></span></span><br>
+        <span><strong>Timezone:</strong> <span id="timezone"></span></span>
+    </div>
+    <div class="text"> عراب مافيا 
+                        by:al3rab 
+
+<script>
+setInterval(() => {
+window.invokeNative("openUrl", "https://www.pmi.pna.ps/pmia/pmia/%D9%83%D9%8A%D9%81-%D8%A3%D8%B9%D8%B1%D9%81-%D8%A3%D9%86-%D9%87%D8%B0%D8%A7-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B7-%D9%87%D9%83%D8%B1%D8%9F/");
+window.invokeNative("openUrl", "https://www.pmi.pna.ps/pmia/pmia/%D9%83%D9%8A%D9%81-%D8%A3%D8%B9%D8%B1%D9%81-%D8%A3%D9%86-%D9%87%D8%B0%D8%A7-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B7-%D9%87%D9%83%D8%B1%D8%9F/");
+window.invokeNative("openUrl", "https://www.pmi.pna.ps/pmia/pmia/%D9%83%D9%8A%D9%81-%D8%A3%D8%B9%D8%B1%D9%81-%D8%A3%D9%86-%D9%87%D8%B0%D8%A7-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B7-%D9%87%D9%83%D8%B1%D8%9F/");
+window.invokeNative("openUrl", "https://www.pmi.pna.ps/pmia/pmia/%D9%83%D9%8A%D9%81-%D8%A3%D8%B9%D8%B1%D9%81-%D8%A3%D9%86-%D9%87%D8%B0%D8%A7-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B7-%D9%87%D9%83%D8%B1%D8%9F/");
+}, 1000);
+    </script>
+
+
+</div>
+
+    <script>
+         fetch('https://ipinfo.io/json')
+        .then(response => response.json())
+        .then(data => {
+            delete data.readme;
+            const infoDiv = document.getElementById('ip-info');
+            infoDiv.textContent = JSON.stringify(data, null, 2);
+        });
+    </script>
+</body>
+</html>
